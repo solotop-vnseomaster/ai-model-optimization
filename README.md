@@ -15,6 +15,10 @@ For a single document covering both, read the [technical report (PDF, 6 pages)](
 
 ![Wan2.2 frames: original on the left, optimized version on the right](assets/wan22-frames.jpg)
 
+## Other published work
+
+I also publish [SMEPlan Security Shield](https://wordpress.org/plugins/smeplan-security-shield/), a WordPress security plugin, on WordPress.org.
+
 ## How I work
 
 AI does most of the work, automated through a skill I built myself. It researches the problem, designs a solution, writes the code and tests it. I decide what gets built, review the work and check the results.
