@@ -49,7 +49,7 @@ Looking at the images would not have found this.
 
 - Tested on one PC: RTX 4060 8 GB, 32 GB RAM, Windows, ComfyUI with ComfyUI-GGUF.
 - The [dev] version only supports guidance values from 2.0 to 5.0 in steps of 0.1.
-- LoRAs have not been tested with the optimized FLUX models.
+- The optimized [dev] model was tested with one character LoRA: 4 image pairs, same prompt and seed. The character stayed consistent and small background details differed. An internal check showed a larger approximation error than in earlier tests without a LoRA, so other LoRAs need their own test. The [schnell] version has not been tested with LoRAs.
 - I compared against Q4_K_S and Q8_0, not the full-precision model.
 
 ## What is not described here
@@ -64,8 +64,8 @@ FLUX.1 [dev] is released under a non-commercial license. The [dev] work here is 
 
 AI did most of this work, automated through a skill I built myself: a structured workflow that researches a problem, designs a solution, writes the code and tests it. My main role is review. I decide what gets built and check the results before they are published. For this project, I also judged the 30 blind image pairs myself.
 
-## Have a similar problem?
+## Have a hard problem?
 
-I work on software and AI models that run too slowly or use too much memory. Send me the model or repo, your hardware, and the result you need: **phanthanhgiang83@gmail.com**
+This project is a demonstration of how I work, not a product. I use AI to work through difficult technical problems, and yours does not have to be about AI models. Send me a short description, what you have tried, and the result you need: **phanthanhgiang83@gmail.com**
 
 I work in writing, by email or chat.

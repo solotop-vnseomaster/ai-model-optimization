@@ -1,6 +1,8 @@
-# Making heavy software and AI models run on modest hardware
+# Solving hard technical problems with AI
 
-I work on software and AI models that run too slowly or use too much memory. These two case studies show the results, how I checked them, and their limits.
+I use AI to work through difficult technical problems: research, design, code and testing. These two case studies show that process on one hard example: making large AI models run on modest hardware.
+
+**The models are a demonstration, not a product. I do not sell them.** What I offer is the same way of working, applied to your problem.
 
 ## Case studies
 
@@ -31,7 +33,7 @@ For each project, I aim to deliver:
 
 ## Contact
 
-Send me the model or repo, your hardware, and the result you need: **phanthanhgiang83@gmail.com**
+Your problem does not have to be about AI models. Send me a short description, what you have tried, and the result you need: **phanthanhgiang83@gmail.com**
 
 I work in writing, by email or chat.
 
